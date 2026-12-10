@@ -83,6 +83,14 @@ section { padding: clamp(72px, 11vw, 136px) 0; }
 .demo video { display: block; width: 100%; height: auto; border-radius: 16px; background: #000; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
 .demo figcaption { margin-top: 16px; max-width: 46rem; }
 
+/* The problem, in numbers */
+.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.stats li { border-top: 2px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; }
+.stats b { font-weight: 800; font-size: clamp(2.75rem, 5vw, 4rem); line-height: 1; letter-spacing: -0.04em; color: var(--accent); }
+.stats p { margin-top: 12px; flex: 1; }
+.src { display: inline-block; margin-top: 12px; color: var(--soft); font-size: 0.875rem; }
+.note { margin-top: clamp(32px, 5vw, 48px); max-width: 46rem; }
+
 /* What's built */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .cards li { background: var(--ground); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
@@ -93,11 +101,13 @@ section { padding: clamp(72px, 11vw, 136px) 0; }
 footer { background: var(--alt); border-top: 1px solid var(--line); padding: 40px 0; font-size: 0.9375rem; }
 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
-@media (max-width: 1000px) and (min-width: 761px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1000px) and (min-width: 761px) { .cards, .stats { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) {
   .bar nav { gap: 16px; font-size: 0.9375rem; }
-  .bar nav a[href="#how"], .bar nav a[href="#privacy"] { display: none; }
+  .bar nav a[href="#how"], .bar nav a[href="#privacy"], .bar nav a[href="#demo"] { display: none; }
   .split, .two, .steps, .cards { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+  .stats p { font-size: 0.9375rem; }
   .cta .button { margin: 0 10px 10px 0; }
   .button.ghost { margin-left: 0; }
   .demo video { border-radius: 10px; }
