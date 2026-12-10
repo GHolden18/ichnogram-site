@@ -39,6 +39,7 @@ section { padding: clamp(72px, 11vw, 136px) 0; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.375rem; letter-spacing: -0.03em; text-decoration: none; }
 .bar nav { display: flex; gap: 28px; font-weight: 600; }
 .bar nav a { text-decoration: none; }
+.bar nav .login { color: var(--accent); }
 .bar nav a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 
 /* Hero */
