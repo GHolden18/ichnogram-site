@@ -21,7 +21,7 @@ body { margin: 0; background: var(--ground); color: var(--text); font: 400 1.062
 a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 0.2em; }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 h1, h2, h3 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(2.5rem, 5.2vw, 4.5rem); }
+h1 { font-size: clamp(2.375rem, 4.4vw, 3.75rem); }
 h2 { font-size: clamp(1.875rem, 3.6vw, 2.75rem); }
 h3 { font-size: 1.375rem; letter-spacing: -0.02em; line-height: 1.2; }
 p { margin: 0; max-width: var(--measure); }
@@ -33,6 +33,7 @@ section { padding: clamp(56px, 7vw, 96px) 0; }
 .big { font-size: clamp(1.125rem, 1.6vw, 1.3125rem); line-height: 1.5; }
 .keep { white-space: nowrap; }
 .hl { color: var(--accent); }
+h1 .hl, h1 .ln { display: block; }
 
 /* Top bar */
 .bar { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; z-index: 2; }
@@ -44,7 +45,7 @@ section { padding: clamp(56px, 7vw, 96px) 0; }
 
 /* Hero */
 .hero { padding-top: clamp(112px, 12vw, 152px); }
-.split { display: grid; grid-template-columns: 1fr 400px; gap: clamp(40px, 6vw, 88px); align-items: center; }
+.split { display: grid; grid-template-columns: 1fr 400px; gap: clamp(32px, 4vw, 56px); align-items: center; }
 .words > * + * { margin-top: 24px; }
 .status { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: 0.9375rem; color: var(--accent); }
 .cta { margin-top: 36px; }
