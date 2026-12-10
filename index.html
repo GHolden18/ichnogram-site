@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ichnogram · Handwritten homework you can replay</title>
-<meta name="description" content="Ichnogram keeps the record of how handwritten homework was made, so students and teachers can replay the work from the first stroke to the answer. Coming soon from Calstead Studios.">
+<meta name="description" content="Ichnogram is handwritten math and science homework you can replay: students write in any browser, teachers see every stroke, plain reasons to take a look, and AI grading help they confirm. Now in testing, from Calstead Studios.">
 <meta name="theme-color" content="#101114">
 <link rel="canonical" href="https://ichnogram.com/">
 <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
@@ -19,9 +19,9 @@
 <header class="bar wrap">
   <a class="logo" href="/" aria-label="Ichnogram home"><img src="/assets/mark.svg" alt="" width="28" height="28">Ichnogram</a>
   <nav aria-label="Main">
+    <a href="#demo">Demo</a>
     <a href="#how">How it works</a>
     <a href="#privacy">Privacy</a>
-    <a href="#contact">Contact</a>
     <a class="login" href="https://app.ichnogram.com/">Log in</a>
   </nav>
 </header>
@@ -30,11 +30,11 @@
 <section class="hero">
   <div class="wrap split">
     <div class="words">
-      <p class="status">Coming soon</p>
+      <p class="status">Now in testing</p>
       <h1>Show your work. <span class="hl">Every stroke of it.</span></h1>
-      <p class="big">Ichnogram is for handwritten math and science homework. It keeps the record of how the work was made, so it can be played back from the first stroke to the answer.</p>
-      <p class="cta"><a class="button" href="mailto:founder@calsteadstudios.com?subject=Ichnogram">Try it with your class</a></p>
-      <p class="soft small">Teachers and schools: write to us and we’ll tell you when it’s ready.</p>
+      <p class="big">Handwritten math and science homework, done in any browser. Ichnogram keeps the record of how the work was made, so the teacher can play it back from the first stroke to the answer.</p>
+      <p class="cta"><a class="button" href="#demo">Watch the demo</a> <a class="button ghost" href="https://app.ichnogram.com/">Log in</a></p>
+      <p class="soft small">Teachers: want to try it with a class? <a href="#contact">Write to us</a>.</p>
     </div>
     <figure class="sheet" aria-label="A replay of handwritten work: 2x + 3 = 11, then 2x = 8, then x = 4, written one stroke at a time.">
       <svg viewBox="0 0 330 330" role="img" aria-hidden="true">
@@ -109,14 +109,41 @@
   </div>
 </section>
 
-<section id="how" class="alt">
+<section id="demo" class="alt">
+  <div class="wrap">
+    <h2 class="over">See it in 45 seconds</h2>
+    <figure class="demo">
+      <video controls playsinline muted preload="metadata" poster="/assets/demo/poster.jpg" width="1120" height="720">
+        <source src="/assets/demo/ichnogram-demo.mp4" type="video/mp4">
+        <a href="/assets/demo/ichnogram-demo.mp4">Download the demo video</a>
+      </video>
+      <figcaption class="soft small">A teacher uploads a worksheet PDF, a student writes the answer by hand, and the teacher replays it in the grader. Recorded in the app’s test mode, so the AI check shows a sample, not a real reading.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="how">
   <div class="wrap">
     <h2 class="over">How it works</h2>
     <ol class="steps">
-      <li><h3>Write it by hand</h3><p>Students do the assignment in Ichnogram with a pen, the same way they would on paper.</p></li>
-      <li><h3>Every stroke is kept</h3><p>Ichnogram records each stroke, erase and pause, in the order it happened.</p></li>
-      <li><h3>Play it back</h3><p>Teachers get the finished page and the replay. Students see exactly what teachers see.</p></li>
+      <li><h3>Assign</h3><p>Upload a worksheet PDF. Ichnogram cuts it into one page per problem, and you fix any cut before it’s saved.</p></li>
+      <li><h3>Write it by hand</h3><p>Students write with a pen or a finger on an iPad, Chromebook, Android tablet or touchscreen laptop. Every stroke, erase and pause is kept, in order.</p></li>
+      <li><h3>Replay and grade</h3><p>Open the grader, replay the work, give a score and a comment. Students see exactly what you see.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="over">What’s built so far</h2>
+    <ul class="cards">
+      <li><h3>A home for each class</h3><p>Announcements, assignments with due dates and points, late and missing, a gradebook you can download, and a to-do list for students.</p></li>
+      <li><h3>The replay</h3><p>Play any problem back at 1x, 4x or 10x. Next to it are plain counts: writing time, strokes, erases, undos and times the student left the page.</p></li>
+      <li><h3>Reasons to take a look</h3><p>Each problem reads as <b>Looks like solving</b>, <b>Worth a look</b> or <b>Strong look</b>, with the reasons in plain words. It compares work with the rest of the class, and short problems stay quiet, because quick clean work is normal there. It never says “AI detected”, and it never marks anyone down.</p></li>
+      <li><h3>AI grading help</h3><p>Add your solutions and the methods you taught. <b>Check with AI</b> reads the student’s writing and suggests a score, checks each step, and notes when the method differs from the one taught in class. You confirm every grade.</p></li>
+      <li><h3>Follow-up checks</h3><p>Want to see it again? Send one student a fresh version of a problem, with new numbers, to write now. Their original work shows beside it.</p></li>
+      <li><h3>Still in testing</h3><p>The rules behind the reasons are first drafts. We’re tuning them on test recordings before any real class relies on them.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -128,7 +155,8 @@
         <li><b>Strokes only.</b> Ichnogram records the writing done inside it: pen strokes and in‑app events.</li>
         <li><b>No camera, microphone or screen recording.</b> Ever.</li>
         <li><b>The same view for everyone.</b> Students see their own replay, just as their teacher does.</li>
-        <li><b>Gone after the term.</b> Work is deleted when the term ends.</li>
+        <li><b>AI only when the teacher asks.</b> Check with AI sends a picture of that one problem’s writing to Anthropic, the maker of Claude. No name, no timing, and it isn’t used to train AI.</li>
+        <li><b>Gone after the term.</b> Work will be deleted when the term ends. That’s being built before the first real class.</li>
       </ul>
       <p class="soft">A replay shows how the work was made. It is evidence for a person to look at, never a verdict, and Ichnogram never marks anyone down on its own.</p>
     </div>
