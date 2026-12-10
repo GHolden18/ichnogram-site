@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ichnogram.com/">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=gap1">
+<link rel="stylesheet" href="/assets/site.css?v=tidy2">
 </head>
 <body>
 <header class="bar wrap">
@@ -113,39 +113,36 @@
 <section id="problem" class="alt">
   <div class="wrap">
     <h2 class="over">Homework scores up. Test scores down.</h2>
-    <div class="gap">
-      <div class="pair">
-        <p class="num up">+18%<span>homework scores</span></p>
-        <p class="num down">−20%<span>exam scores</span></p>
-      </div>
-      <div class="body">
-        <p class="big">That’s what happened to 26,811 middle and high school students in China within six months of starting to use generative AI. Their time on homework fell from about 64 minutes to 45.</p>
-        <a class="src" href="https://cepr.org/voxeu/columns/generative-ai-learning-penalty-secondary-school">Strömberg, Lei and Wu, CEPR working paper, 2026</a>
-        <p>The same gap showed up in a classroom experiment: high school students who practiced math with ChatGPT got 48% more practice problems right, then scored 17% worse on the test.</p>
-        <a class="src" href="https://hechingerreport.org/kids-chatgpt-worse-on-tests/">University of Pennsylvania study of about 1,000 students, working paper</a>
-      </div>
+    <div class="lead">
+      <p class="num">96<span>take-home exam average</span></p>
+      <p class="arrow" aria-hidden="true">→</p>
+      <p class="num down">48<span>same class, in-person final</span></p>
+      <p class="leadnote">One Brown University math economics class, spring 2026. <a class="src" href="https://fortune.com/2026/06/29/roberto-serrano-brown-university-massacre-ai-cheating/">Fortune</a></p>
     </div>
-    <h3 class="sub">And it’s spreading</h3>
     <ul class="stats">
-      <li><b>62%</b><p>of U.S. students, middle school through college, used AI for homework by December 2025. In May it was 48%.</p><a class="src" href="https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html">RAND, 2026</a></li>
-      <li><b>59%</b><p>of U.S. teens say students at their school use AI to cheat at least somewhat often.</p><a class="src" href="https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/">Pew Research Center, 2026</a></li>
-      <li><b>78%</b><p>of college faculty say cheating on their campus has gone up since AI tools arrived. 90% expect AI to weaken students’ critical thinking.</p><a class="src" href="https://imaginingthedigitalfuture.org/wp-content/uploads/2026/01/Elon-AACU-faculty-AI-survey-full-report-1-21-26.pdf">Elon University and AAC&amp;U faculty survey, 2026</a></li>
+      <li><b>62%</b><p>of students use AI for homework. Up from 48% in seven months.</p><a class="src" href="https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html">RAND, 2026</a></li>
+      <li><b>59%</b><p>of teens say AI cheating is common at their school.</p><a class="src" href="https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/">Pew Research Center, 2026</a></li>
+      <li><b>57%</b><p>of teachers say AI makes it harder to tell what students know.</p><a class="src" href="https://www.ipsos.com/en-us/teachers-concerned-about-impact-ai-students-critical-thinking">NPR/Ipsos, 2026</a></li>
+      <li><b>78%</b><p>of college faculty say cheating is up since AI arrived.</p><a class="src" href="https://imaginingthedigitalfuture.org/wp-content/uploads/2026/01/Elon-AACU-faculty-AI-survey-full-report-1-21-26.pdf">Elon University and AAC&amp;U, 2026</a></li>
+      <li><b>−17%</b><p>on the test after practicing math with ChatGPT.</p><a class="src" href="https://hechingerreport.org/kids-chatgpt-worse-on-tests/">Penn researchers, working paper</a></li>
+      <li><b>39%</b><p>of teachers now require more work by hand.</p><a class="src" href="https://www.ipsos.com/en-us/teachers-concerned-about-impact-ai-students-critical-thinking">NPR/Ipsos, 2026</a></li>
     </ul>
-    <p class="soft note">Students know it too: 67% say using AI for schoolwork hurts critical thinking (<a href="https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html">RAND</a>). When the answer comes from a chatbot, the practice that builds the skill never happens, and the homework grade stops telling you what a student can do.</p>
   </div>
 </section>
 
-<section>
-  <div class="wrap two">
-    <h2>Why not an AI detector?</h2>
-    <div class="body">
-      <p class="big">Detectors read the finished text and guess. They get it wrong, and the wrong guesses land on real students.</p>
-      <ul class="facts">
-        <li><b>61% of essays by non-native English writers</b> were labeled AI-written by seven detectors in a Stanford study. <a class="src" href="https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers">Stanford HAI, 2023</a></li>
-        <li><b>64% of K-12 teachers</b> say students got in trouble for using AI, or for being accused of it. <a class="src" href="https://cdt.org/press/new-research-educators-still-struggling-with-generative-ai-detection-discipline-and-distrust-despite-increased-school-guidance/">Center for Democracy &amp; Technology, 2024</a></li>
+<section id="detectors">
+  <div class="wrap">
+    <h2 class="over">AI detectors guess. Ichnogram shows the work.</h2>
+    <div class="versus">
+      <ul class="stats tall">
+        <li><b>61%</b><p>of essays by non-native English writers were flagged as AI.</p><a class="src" href="https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers">Stanford HAI, 2023</a></li>
+        <li><b>64%</b><p>of teachers say students got in trouble over AI, some only accused.</p><a class="src" href="https://cdt.org/press/new-research-educators-still-struggling-with-generative-ai-detection-discipline-and-distrust-despite-increased-school-guidance/">Center for Democracy &amp; Technology, 2024</a></li>
       </ul>
-      <p>Ichnogram doesn’t guess from the answer. It keeps the record of how the answer was made: the order of the steps, the erasing, the pauses, the method. You see the evidence and make the call. We’re testing how copying an answer by hand differs from working it out, so the reasons Ichnogram gives are still first drafts.</p>
-      <p class="soft">Ichnogram never says “AI detected” and never marks anyone down. It points you to work worth a look, and the student sees exactly what you see.</p>
+      <div class="body">
+        <p class="big">A detector reads the finished answer and guesses. Ichnogram keeps the record of how the answer was made: the order of the steps, the erasing, the pauses, the method.</p>
+        <p>You see the evidence and make the call. Ichnogram never says “AI detected” and never marks anyone down. It points you to work worth a look, and the student sees exactly what you see.</p>
+        <p class="soft small">We’re still testing how copying an answer by hand differs from working it out, so the reasons Ichnogram gives are first drafts.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -189,37 +186,30 @@
 </section>
 
 <section id="privacy">
-  <div class="wrap two">
-    <h2>What it records, and what it doesn’t</h2>
-    <div class="body">
-      <ul class="facts">
-        <li><b>Strokes only.</b> Ichnogram records the writing done inside it: pen strokes and in‑app events.</li>
-        <li><b>No camera, microphone or screen recording.</b> Ever.</li>
-        <li><b>The same view for everyone.</b> Students see their own replay, just as their teacher does.</li>
-        <li><b>AI only when the teacher asks.</b> Check with AI sends a picture of that one problem’s writing to Anthropic, the maker of Claude. No name, no timing, and it isn’t used to train AI.</li>
-        <li><b>Gone after the term.</b> Work will be deleted when the term ends. That’s being built before the first real class.</li>
-      </ul>
-      <p class="soft">A replay shows how the work was made. It is evidence for a person to look at, never a verdict, and Ichnogram never marks anyone down on its own.</p>
-    </div>
+  <div class="wrap">
+    <h2 class="over">What it records, and what it doesn’t</h2>
+    <ul class="grid6">
+      <li><h3>Strokes only</h3><p>The writing done inside Ichnogram: pen strokes and in‑app events.</p></li>
+      <li><h3>No camera, ever</h3><p>No microphone and no screen recording either.</p></li>
+      <li><h3>Same view for everyone</h3><p>Students see their own replay, just as their teacher does.</p></li>
+      <li><h3>AI only when the teacher asks</h3><p>Check with AI sends a picture of one problem’s writing to Anthropic, the maker of Claude. No name, no timing, no AI training.</p></li>
+      <li><h3>Gone after the term</h3><p>Work will be deleted when the term ends. That’s being built before the first real class.</p></li>
+      <li><h3>Never a verdict</h3><p>A replay is evidence for a person to look at. Ichnogram never marks anyone down on its own.</p></li>
+    </ul>
   </div>
 </section>
 
-<section class="alt name">
+<section id="contact" class="alt">
   <div class="wrap two">
-    <h2>About the name</h2>
     <div class="body">
-      <p class="big">An ichnogram is a footprint record: from the Greek <i>ichnos</i>, a track, and <i>‑gram</i>, a record.</p>
-      <p class="soft">Said <b class="keep">ICK‑no‑gram</b>. Every piece of work leaves tracks. Ichnogram keeps them.</p>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap two">
-    <h2>Say hello</h2>
-    <div class="body">
-      <p>Teaching math or science and want to try Ichnogram with a class? We’d love to hear from you.</p>
+      <h2>Try it with a class</h2>
+      <p>Teaching math or science? We’d love to hear from you.</p>
       <p class="cta"><a class="button" href="mailto:founder@calsteadstudios.com?subject=Ichnogram">founder@calsteadstudios.com</a></p>
+    </div>
+    <div class="body">
+      <h2>About the name</h2>
+      <p>An ichnogram is a footprint record: from the Greek <i>ichnos</i>, a track, and <i>‑gram</i>, a record. Said <b class="keep">ICK‑no‑gram</b>.</p>
+      <p class="soft">Every piece of work leaves tracks. Ichnogram keeps them.</p>
     </div>
   </div>
 </section>
