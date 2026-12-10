@@ -84,12 +84,22 @@ section { padding: clamp(72px, 11vw, 136px) 0; }
 .demo figcaption { margin-top: 16px; max-width: 46rem; }
 
 /* The problem, in numbers */
-.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .stats li { border-top: 2px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; }
 .stats b { font-weight: 800; font-size: clamp(2.75rem, 5vw, 4rem); line-height: 1; letter-spacing: -0.04em; color: var(--accent); }
 .stats p { margin-top: 12px; flex: 1; }
 .src { display: inline-block; margin-top: 12px; color: var(--soft); font-size: 0.875rem; }
 .note { margin-top: clamp(32px, 5vw, 48px); max-width: 46rem; }
+
+/* The homework and test gap */
+.gap { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(32px, 6vw, 88px); align-items: start; margin-bottom: clamp(56px, 8vw, 96px); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.num { margin: 0; font-weight: 800; font-size: clamp(3.5rem, 8vw, 6.5rem); line-height: 0.95; letter-spacing: -0.05em; }
+.num span { display: block; margin-top: 12px; font-size: 1rem; letter-spacing: 0; font-weight: 600; color: var(--soft); }
+.num.up { color: var(--text); }
+.num.down { color: var(--accent); }
+.gap .body > .src { margin-top: 8px; }
+.sub { margin-bottom: 24px; }
 
 /* What's built */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -106,7 +116,8 @@ footer { background: var(--alt); border-top: 1px solid var(--line); padding: 40p
   .bar nav { gap: 16px; font-size: 0.9375rem; }
   .bar nav a[href="#how"], .bar nav a[href="#privacy"], .bar nav a[href="#demo"] { display: none; }
   .split, .two, .steps, .cards { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+  .gap { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; gap: 28px; }
   .stats p { font-size: 0.9375rem; }
   .cta .button { margin: 0 10px 10px 0; }
   .button.ghost { margin-left: 0; }
